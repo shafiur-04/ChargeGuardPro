@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">ChargeGuard Pro</string>
+    <string name="service_status_running">Service Status: Running</string>
+</resources>
